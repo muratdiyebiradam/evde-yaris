@@ -5,5 +5,25 @@ Aile içinde oynanan, salonda geçen tarayıcı tabanlı araba oyunu.
 Oyun: https://muratdiyebiradam.github.io/evde-yaris/
 
 ## Sesler ve müzik
-- Motor sesi: `engine.wav`, [buntine/CarEngines](https://github.com/buntine/CarEngines) — CC0 1.0 (kamu malı). Mono'ya çevrildi ve kesintisiz döngü yapıldı.
-- Müzikler, lastik ve çarpma sesleri oyunun içinde kodla üretiliyor.
+- `sounds/classic.wav` (Motor 7): `engine.wav`, [buntine/CarEngines](https://github.com/buntine/CarEngines) — CC0 1.0 (kamu malı).
+- `sounds/copper, creative, diamond, gold, iron, stone, skid, collision, landing`: [FoundationGames/Automobility](https://github.com/FoundationGames/Automobility) — MIT Lisansı (aşağıda).
+- Hepsi mono'ya çevrildi, motorlar kesintisiz döngü yapıldı. Müzikler oyunun içinde kodla üretiliyor.
+
+### Automobility MIT Lisansı
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
